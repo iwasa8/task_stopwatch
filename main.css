@@ -1,0 +1,10 @@
+.watch {
+  font-size: 30px;
+  font-weight: 800;
+  text-align: left;
+  margin-left: 17px;
+  color: #333;
+}
+.three_button {
+    justify-content: space-between;
+}
